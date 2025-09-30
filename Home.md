@@ -1,0 +1,3 @@
+Welcome to the Minesweeper wiki!
+ich werde dieses programmm versuchen später noch deutlich zu optimisieren und den code schöner zu schreiben was jetzt erst ansteht ist für mich win und loose funktionen hinzuzufügen sowie es so machen das die position die man als aller erstes clickt immer 0 ist das problem darin liegt nur das wenn ich die minengeneration erst dann starten wenn die knöpfe schon platziert sind später (gegen dezember) werde ichauch versuchen tkinter mit einem selbst geschriebenen program zu ersetztn welches ich sowohl generell nutzen kann als auch spezifischer für ein flüssiger minesweeper ähnlich wie ttk nur das es eben den retro look von tkinter behält
+ 
